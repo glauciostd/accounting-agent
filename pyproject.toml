@@ -1,0 +1,11 @@
+[project]
+name = "accounting-agent"
+version = "0.1.0"
+description = "Projeto do curso Engenharia de Agentes em Produção - I2A2"
+requires-python = ">=3.10"
+
+dependencies = [
+    "langchain",
+    "langchain-openai",
+    "python-dotenv"
+]
